@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATHENS PLUMBERS Ο.Ε. | Υδραυλικός & Θερμοϋδραυλικός στο Παλαιό Φάληρο</title>
+  <meta name="description" content="ATHENS PLUMBERS Ο.Ε. - Υδραυλικές επισκευές, διαρροές, αποφράξεις, αλλαγές μπαταριών, θερμοϋδραυλικές εγκαταστάσεις και εγκαταστάσεις αερίου στο Παλαιό Φάληρο." />
+  <style>
+    :root{--navy:#07182f;--blue:#0b63ce;--light:#f3f8fc;--text:#253246;--line:#e3eaf2;--green:#12a66a;--star:#ffb400}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:#fff;line-height:1.55}
+    a{text-decoration:none}
+    .top{background:var(--navy);color:white;padding:10px 20px;font-size:14px}
+    .top-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    header{max-width:1160px;margin:auto;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+    .logo{font-size:23px;font-weight:900;color:var(--navy);letter-spacing:-.5px}
+    .logo span{color:var(--blue)}
+    .phone{background:var(--blue);color:#fff;padding:12px 18px;border-radius:999px;font-weight:900;white-space:nowrap}
+    .hero{background:linear-gradient(135deg,#edf6ff 0%,#ffffff 48%,#edf7ff 100%);padding:70px 20px}
+    .hero-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+    .badge{display:inline-block;background:#e4f1ff;color:var(--blue);padding:8px 13px;border-radius:999px;font-weight:900;margin-bottom:18px}
+    h1{margin:0 0 18px;color:var(--navy);font-size:48px;line-height:1.06;letter-spacing:-1.7px}
+    .lead{font-size:19px;margin:0 0 28px;max-width:650px;color:#344054}
+    .buttons{display:flex;gap:13px;flex-wrap:wrap}
+    .btn{display:inline-flex;justify-content:center;align-items:center;padding:15px 22px;border-radius:12px;font-weight:900;border:1px solid transparent}
+    .primary{background:var(--blue);color:#fff}
+    .secondary{background:#fff;color:var(--navy);border-color:var(--line)}
+    .hero-photo{position:relative;border-radius:26px;overflow:hidden;min-height:520px;box-shadow:0 24px 60px rgba(7,24,47,.18);background:#d9e4ef}
+    .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+    .rating{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(255,255,255,.94);border-radius:18px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+    .stars{color:var(--star);font-size:23px;letter-spacing:1px}.rating b{color:var(--navy)}
+    section{padding:72px 20px}.container{max-width:1160px;margin:auto}.section-title{text-align:center;margin-bottom:38px}
+    .section-title h2{margin:0;color:var(--navy);font-size:38px;letter-spacing:-1px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 12px 30px rgba(7,24,47,.06)}
+    .card .icon{font-size:34px;margin-bottom:12px}.card h3{margin:0 0 10px;color:var(--navy);font-size:22px}
+    .work{background:var(--light)}
+    .work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .work-img{border-radius:22px;overflow:hidden;background:#d9e4ef;height:310px;box-shadow:0 16px 40px rgba(7,24,47,.1)}
+    .work-img img{width:100%;height:100%;object-fit:cover;display:block}
+    .trust-box{background:var(--navy);color:#fff;border-radius:26px;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+    .trust-box h2{margin:0 0 14px;font-size:34px;line-height:1.15;letter-spacing:-1px}.trust-box p{color:#d7e2f0;margin:0;font-size:18px}
+    .checks{display:grid;gap:13px}.check{display:flex;gap:12px;align-items:flex-start}
+    .tick{width:26px;height:26px;min-width:26px;border-radius:50%;background:#d7f8e8;color:var(--green);display:flex;align-items:center;justify-content:center;font-weight:900}
+    .reviews{background:var(--light)}.review-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+    .review-card .name{font-weight:900;color:var(--navy);margin-bottom:5px;font-size:21px}.review-card p{margin:8px 0 0}
+    .hours{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.hours .section-title{text-align:left;margin-bottom:20px}
+    .hours-box{border:1px solid var(--line);border-radius:22px;padding:26px;background:#fff}.hours-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #eef2f6;gap:16px}.hours-row:last-child{border-bottom:0}
+    .cta{background:linear-gradient(135deg,var(--blue),#00469b);color:#fff;text-align:center;padding:70px 20px}.cta h2{margin:0 0 12px;font-size:38px;letter-spacing:-1px}.cta p{margin:0 auto 26px;color:#eaf4ff;font-size:18px;max-width:690px}.cta .btn{background:#fff;color:var(--navy)}
+    footer{background:var(--navy);color:#cfdae8;padding:26px 20px}.footer-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+    @media(max-width:1000px){.work-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:900px){.hero-inner,.grid,.trust-box,.hours{grid-template-columns:1fr}h1{font-size:38px}.section-title h2,.trust-box h2,.cta h2{font-size:30px}.hero-photo{min-height:420px}header{align-items:flex-start}}
+    @media(max-width:560px){.work-grid{grid-template-columns:1fr}.work-img{height:340px}}
+  </style>
+</head>
+<body>
+  <div class="top"><div class="top-inner"><div>📍 Γοργοποτάμου 22, Παλαιό Φάληρο 175 64</div><div>⭐ 5,0 αξιολόγηση · 84 κριτικές</div></div></div>
+  <header><div class="logo">ATHENS <span>PLUMBERS</span> Ο.Ε.</div><a class="phone" href="tel:6971892401">📞 697 189 2401</a></header>
+  <main>
+    <section class="hero"><div class="hero-inner"><div><div class="badge">Υδραυλικός & Θερμοϋδραυλικός στο Παλαιό Φάληρο</div><h1>Άμεση λύση για υδραυλικές βλάβες, εγκαταστάσεις και διαρροές</h1><p class="lead">Η ATHENS PLUMBERS Ο.Ε. αναλαμβάνει υδραυλικές επισκευές, αποφράξεις, αλλαγές μπαταριών, θερμοϋδραυλικές εγκαταστάσεις και εγκαταστάσεις αερίου με συνέπεια, καθαρή δουλειά και επαγγελματικό αποτέλεσμα.</p><div class="buttons"><a class="btn primary" href="tel:6971892401">📞 Καλέστε τώρα</a><a class="btn secondary" href="#services">Δείτε υπηρεσίες</a></div></div><div class="hero-photo"><img src="hero-bathroom.jpg" alt="Υδραυλική εγκατάσταση μπάνιου από ATHENS PLUMBERS Ο.Ε."><div class="rating"><div class="stars">★★★★★</div><b>5,0 αξιολόγηση στο Google</b><br><span>84 κριτικές · άμεση εξυπηρέτηση · προσεκτική δουλειά</span></div></div></div></section>
+    <section id="services"><div class="container"><div class="section-title"><h2>Υπηρεσίες</h2></div><div class="grid"><div class="card"><div class="icon">🛠️</div><h3>Υδραυλικές επισκευές</h3><p>Επισκευές σε μπάνιο, κουζίνα, σωληνώσεις, καζανάκια, νιπτήρες και καθημερινές υδραυλικές βλάβες.</p></div><div class="card"><div class="icon">💧</div><h3>Διαρροές & αποφράξεις</h3><p>Άμεση αντιμετώπιση διαρροών και αποφράξεων με στόχο γρήγορη λύση και καθαρό αποτέλεσμα.</p></div><div class="card"><div class="icon">🔥</div><h3>Θερμοϋδραυλικά & αέριο</h3><p>Θερμοϋδραυλικές εγκαταστάσεις, εργασίες θέρμανσης και εγκαταστάσεις αερίου.</p></div><div class="card"><div class="icon">🚿</div><h3>Αλλαγές μπαταριών</h3><p>Αντικατάσταση μπαταριών, ντουζιέρων, αξεσουάρ μπάνιου και βασικών υδραυλικών εξαρτημάτων.</p></div><div class="card"><div class="icon">🏠</div><h3>Εγκαταστάσεις μπάνιου</h3><p>Τοποθετήσεις ειδών υγιεινής, νιπτήρων, καζανακίων, ντουζιέρας και υδραυλικών παροχών.</p></div><div class="card"><div class="icon">☀️</div><h3>Ηλιακοί θερμοσίφωνες</h3><p>Εργασίες σε ηλιακούς θερμοσίφωνες και θερμοϋδραυλικά συστήματα.</p></div></div></div></section>
+    <section class="work"><div class="container"><div class="section-title"><h2>Δείγματα δουλειάς</h2></div><div class="work-grid"><div class="work-img"><img src="bathroom-1.jpg" alt="Δείγμα υδραυλικής εγκατάστασης μπάνιου"></div><div class="work-img"><img src="bathroom-2.jpg" alt="Δείγμα εγκατάστασης νιπτήρα μπάνιου"></div><div class="work-img"><img src="technical-installation.jpg" alt="Θερμοϋδραυλική εγκατάσταση"></div><div class="work-img"><img src="solar-water-heater.jpg" alt="Ηλιακός θερμοσίφωνας"></div></div></div></section>
+    <section class="trust"><div class="container"><div class="trust-box"><div><h2>Γιατί να μας καλέσετε</h2><p>Όταν υπάρχει διαρροή, βλάβη ή ανάγκη για εγκατάσταση, δεν θέλετε υποσχέσεις. Θέλετε κάποιον που έρχεται στην ώρα του, εξηγεί καθαρά το κόστος και τελειώνει τη δουλειά σωστά.</p></div><div class="checks"><div class="check"><span class="tick">✓</span><div>Συνεπής και γρήγορη εξυπηρέτηση</div></div><div class="check"><span class="tick">✓</span><div>Προσοχή στη λεπτομέρεια</div></div><div class="check"><span class="tick">✓</span><div>Καθαρή δουλειά στον χώρο</div></div><div class="check"><span class="tick">✓</span><div>Λογικές τιμές και ξεκάθαρη συνεννόηση</div></div></div></div></div></section>
+    <section class="reviews"><div class="container"><div class="section-title"><h2>Τι λένε οι πελάτες</h2></div><div class="grid"><div class="review-card"><div class="name">George</div><div class="stars">★★★★★</div><p>Συνεπής, γρήγορος και πολύ προσεκτικός στη δουλειά του.</p></div><div class="review-card"><div class="name">Natalie</div><div class="stars">★★★★★</div><p>Πολύ καλή δουλειά με προσοχή στη λεπτομέρεια και άμεση εξυπηρέτηση.</p></div><div class="review-card"><div class="name">Katerina</div><div class="stars">★★★★★</div><p>Συνεπής, ευγενικός και προσεκτικός. Όλα λειτούργησαν άψογα.</p></div></div></div></section>
+    <section><div class="container hours"><div><div class="section-title"><h2>Ωράριο & περιοχή</h2></div><a class="btn primary" href="tel:6971892401">📞 697 189 2401</a></div><div class="hours-box"><div class="hours-row"><b>Δευτέρα - Παρασκευή</b><span>7:30 π.μ. - 5:00 μ.μ.</span></div><div class="hours-row"><b>Σάββατο</b><span>8:00 π.μ. - 3:00 μ.μ.</span></div><div class="hours-row"><b>Κυριακή</b><span>Κλειστά</span></div><div class="hours-row"><b>Διεύθυνση</b><span>Γοργοποτάμου 22, Παλαιό Φάληρο</span></div></div></div></section>
+    <section class="cta"><h2>Χρειάζεστε υδραυλικό σήμερα;</h2><p>Καλέστε την ATHENS PLUMBERS Ο.Ε. για υδραυλικές επισκευές, θερμοϋδραυλικές εγκαταστάσεις, διαρροές, αποφράξεις και εργασίες αερίου.</p><a class="btn" href="tel:6971892401">📞 Καλέστε τώρα: 697 189 2401</a></section>
+  </main>
+  <footer><div class="footer-inner"><div>© 2026 ATHENS PLUMBERS Ο.Ε.</div><div>Γοργοποτάμου 22, Παλαιό Φάληρο 175 64 · 697 189 2401</div></div></footer>
+</body>
+</html>
